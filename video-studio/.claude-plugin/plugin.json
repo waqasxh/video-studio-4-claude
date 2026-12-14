@@ -2,5 +2,6 @@
   "name": "video-studio",
   "version": "0.1.0",
   "description": "Generate and edit short videos from Claude Code with fal.ai LongCat-Video and MiniMax H3, with cost estimates, confirmation gates and a monthly budget.",
-  "author": { "name": "Local" }
+  "author": { "name": "Local" },
+  "license": "MIT"
 }
