@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "video-studio": {
+      "command": "uv",
+      "args": ["run", "--project", "${CLAUDE_PLUGIN_ROOT}/server", "video-studio-mcp"],
+      "env": {
+        "FAL_KEY": "${FAL_KEY}",
+        "MINIMAX_API_KEY": "${MINIMAX_API_KEY}"
+      }
+    }
+  }
+}

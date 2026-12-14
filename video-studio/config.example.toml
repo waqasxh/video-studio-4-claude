@@ -1,0 +1,17 @@
+# Copy to ~/.video-studio/config.toml (Windows: %USERPROFILE%\.video-studio\config.toml)
+
+output_dir = "./videos"              # relative to the current project
+confirm_above_usd = 0.50             # any single call above this needs confirm=true
+monthly_budget_usd = 120.00          # hard stop when the ledger would exceed this
+warn_at_budget_fraction = 0.8
+
+[defaults.short]                     # informational shorts
+provider = "longcat"
+aspect_ratio = "9:16"
+duration_s = 5
+
+[defaults.cooking]
+provider = "minimax"
+model = "MiniMax-H3"
+resolution = "768P"
+generate_audio = false               # I add my own audio in the edit

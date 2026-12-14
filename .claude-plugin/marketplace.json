@@ -1,0 +1,11 @@
+{
+  "name": "video-studio-local",
+  "owner": { "name": "Local" },
+  "plugins": [
+    {
+      "name": "video-studio",
+      "source": "./video-studio",
+      "description": "Generate and edit short videos with fal.ai LongCat-Video and MiniMax H3, with cost guard-rails."
+    }
+  ]
+}
